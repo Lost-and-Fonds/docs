@@ -6,5 +6,7 @@ Stashd is self-hosted preservation infrastructure. The basic flow is:
 Stash → Vault → Broadcasts
 ```
 
-Start with the [core README](https://github.com/Lost-and-Fonds/stashd), then
-follow its installation and PostgreSQL-backed development instructions.
+For existing PHP installations, start with the
+[PHP Core README](https://github.com/Lost-and-Fonds/stashd-core-php). See the
+[repository migration notice](../repository-transition.md) before changing
+source or deployment URLs.
