@@ -4,9 +4,9 @@ The current repository map is:
 
 | Area | Repository |
 |---|---|
-| Application and native runtime | [stashd](https://github.com/Lost-and-Fonds/stashd) |
+| Maintained PHP application | [stashd-core-php](https://github.com/Lost-and-Fonds/stashd-core-php) |
 | Contract | [plugin-api](https://github.com/Lost-and-Fonds/plugin-api) |
-| PHP SDK | [plugin-sdk](https://github.com/Lost-and-Fonds/plugin-sdk) |
+| PHP SDK | [stashd-php-sdk](https://github.com/Lost-and-Fonds/stashd-php-sdk) |
 | Jellyfin Broadcast | [jellyfin](https://github.com/Lost-and-Fonds/jellyfin) |
 | Plex Broadcast | [plex](https://github.com/Lost-and-Fonds/plex) |
 | Planned Podcast Broadcast | [podcast](https://github.com/Lost-and-Fonds/podcast) |
