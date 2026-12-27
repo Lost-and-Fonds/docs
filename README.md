@@ -4,8 +4,10 @@ Curated documentation for Stashd,
 its native plugin contract, SDK, and provider ecosystem. This repository is a
 useful guide and reference, not a dump of historical monorepo Markdown.
 
+Start with the [Rust Core implementation brief](https://github.com/Lost-and-Fonds/stashd/blob/main/docs/implementation.md)
+for current development scope, source guidance and acceptance boundaries.
 See the [repository migration notice](repository-transition.md) for the
-canonical PHP location and guidance for existing installations.
+Rust/PHP repository split and guidance for existing installations.
 
 ## Sections
 
